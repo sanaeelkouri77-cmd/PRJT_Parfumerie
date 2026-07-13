@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parfumerie</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+
+
+    <header class="main-header">
+        <h1>Parfumerie de luxe</h1>
+        <h2>Nos parfums</h2>
+    </header>
+
+
+
+
+    <main class="products-container">
+        
+        <div class="product-card">
+            <div class="product-image">
+                <img src="/images/p1.png" alt="Dior Sauvage">
+            </div>
+            <div class="product-info">
+                <h3>Dior Sauvage</h3>
+                <p class="price">900 DH</p>
+                <button class="btn-order"
+                        data-nom="Dior Sauvage"
+                         data-prix="900 DH">Commander</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="/images/p2.png" alt="Bleu de Chanel">
+            </div>
+                <div class="product-info">
+                    <h3>Bleu de Chanel</h3>
+                    <p class="price">950 DH</p>
+                    <button class="btn-order"
+                         data-nom="Bleu de Chanel"
+                        data-prix="950 DH">Commander</button>
+                </div>
+        </div>
+        <div class="card">
+            <div class="product-image">
+                <img src="/images/p3.png" alt="YSL Libre">
+            </div>
+            <div class="product-info">
+                <h3>YSL Libre</h3>
+                <p class="price">1100 DH</p>
+                <button class="btn-order"
+                      data-nom="YSL Libre"
+                      data-prix="1100 DH">Commander</button>
+            </div>
+        </div>
+<div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+        </main>
+
+
+
+
+
+        <section id="espace-commande" class="checkout-section">
+            <div class="checkout-box">
+                <h2>Finaliser votre commande</h2>
+               <p class="selected-product">
+               Produit sélectionné : <strong id="parfum-choisi">-</strong> (<span id="prix-choisi">-</span>)
+               </p>
+                <form action="traiter_commande.php" method="POST" class="order-form">
+                    
+                    
+                    <div class="form-group">
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom et prenom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Numéro de téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ville">Ville *</label>
+                        <input type="text" id="ville" name="ville" placeholder="Votre ville" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adresse">Adresse de livraison *</label>
+                        <textarea id="adresse" name="adresse" rows="3" placeholder="votre adresse exacte de livraison" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="parfum_input">Parfum sélectioné *</label>
+                        <input type="hidden" id="parfum_input" name="parfum_selectionne">
+                    </div>
+                    <button type="submit" class="btn-submit">Confirmer la commande</button>
+                </form>
+            </div>
+        </section>
+
+
+
+
+        <script>
+           
+            const boutons = document.querySelectorAll(".btn-order");
+
+               boutons.forEach(function(bouton){
+
+    bouton.addEventListener("click", function(){
+
+        const nom = bouton.dataset.nom;
+        const prix = bouton.dataset.prix;
+
+        ouvrirFormulaire(nom, prix);
+
+    });
+
+});
+
+           function ouvrirFormulaire(nom, prix) {
+
+    document.getElementById("parfum-choisi").textContent = nom;
+
+    document.getElementById("prix-choisi").textContent = prix;
+    
+    document.getElementById('parfum_input').value = nomParfum;
+
+     document.getElementById("espace-commande").classList.add("active");
+
+
+    document.getElementById("espace-commande").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+        </script>
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+    "name": "sanae/parfumerie",
+    "description": "Parfumerie PHP application",
+    "autoload": {
+        "psr-4": {
+            "App\\": ""
+        }
+    },
+    "require": {}
+}
