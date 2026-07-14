@@ -59,7 +59,7 @@ let prix50EnMemoire = "";
 
               document.getElementById("form-commande").reset();
     document.getElementById("zone-message-cadeau").style.display = "none";
-    
+
     document.getElementById("espace-commande").classList.remove("active");
 });
 
@@ -266,7 +266,7 @@ promotions: {
   <div class="row g-0 align-items-center">
 
     <div class="col-md-5">
-      <img src="images/pk.png"
+      <img src="images/CADEAUX/pk.png"
            class="img-fluid rounded-start h-100"
            alt="Service Cadeaux">
     </div>

@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use App\Database;
+use App\Config\Database;
 // require_once("../config/database.php");
 
 class Admin

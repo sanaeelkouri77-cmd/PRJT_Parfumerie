@@ -1,6 +1,6 @@
 <?php
 namespace App\Models;
-use App\Database;
+use App\Config\Database;
 // require_once(__DIR__ . "/../config/database.php");
 
 class Parfum

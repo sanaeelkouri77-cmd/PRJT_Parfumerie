@@ -1,6 +1,6 @@
 
 <?php
-
+require_once __DIR__ . "/../vendor/autoload.php";
 // require_once("../models/Parfum.php");
 use App\Models\Parfum;
 $parfum = new Parfum();

@@ -6,5 +6,6 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Hp\\Parfumerie\\' => array($baseDir . '/src'),
+    'App\\Config\\' => array($baseDir . '/config'),
+    'App\\' => array($baseDir . '/'),
 );

@@ -2,7 +2,7 @@
   <div class="container">
 
     <a class="navbar-brand" href="#">
-      <img src="images/logo.png"
+      <img src="images/LOGO/logo.png"
                  class="icon-logo"
                  alt="logo">
     </a>

@@ -58,6 +58,7 @@ CREATE TABLE `commandes` (
   `prix_total` varchar(20) NOT NULL,
   `cadeau` varchar(5) DEFAULT NULL,
   `message_cadeau` text DEFAULT NULL
+  `refcommande` varchar(20) NOT NULL,
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --

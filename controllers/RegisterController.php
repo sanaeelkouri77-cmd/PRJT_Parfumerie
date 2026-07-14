@@ -1,4 +1,6 @@
 <?php
+
+use App\Models\Admin;
 session_start();
 
 require_once("../models/Admin.php");
